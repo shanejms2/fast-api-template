@@ -29,7 +29,7 @@ Before committing, ensure:
 Before staging changes, ensure the project passes all tests:
 ```bash
 # Navigate to tests directory
-cd NumbersMadeEasy/apps/api/tests/
+cd apps/api/tests/
 
 # Run tests to check for errors
 poetry run pytest
@@ -178,7 +178,7 @@ git branch
 
 ```bash
 # 1. Pre-commit testing
-cd NumbersMadeEasy/apps/api/tests/
+cd apps/api/tests/
 poetry run pytest
 
 # 2. Check gitignore and stage changes
@@ -286,7 +286,7 @@ git push origin --delete feature/branch-name
 - Use descriptive branch names
 
 ### Code Quality
-- Run tests before committing (`cd NumbersMadeEasy/apps/api/tests/ && poetry run pytest`)
+- Run tests before committing (`cd apps/api/tests/ && poetry run pytest`)
 - Run linting before committing (`flake8`, `black`, `isort`)
 - Ensure all tests pass
 - Follow the project's coding standards
@@ -375,7 +375,7 @@ Add these to your `.gitconfig`:
 
 ### Git Hooks
 Consider setting up pre-commit hooks for:
-- Test execution (`cd NumbersMadeEasy/apps/api/tests/ && poetry run pytest`)
+- Test execution (`cd apps/api/tests/ && poetry run pytest`)
 - Linting (`flake8`, `black`, `isort`)
 - Testing
 - Commit message validation
